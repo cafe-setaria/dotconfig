@@ -1,0 +1,20 @@
+[user]
+    name = cafe-setaria
+    email = gh.setaria@yukimura.moe
+[core]
+    editor = nvim
+    quotePath = false
+    ; hooksPath = ~/.config/git/hooks
+    excludesfile = ~/.config/git/ignore
+[init]
+    defaultBranch = master
+[pull]
+    rebase = true
+[log]
+    abbrevCommit = true
+[format]
+    pretty = oneline
+[alias]
+    logs = log
+[credential]
+    helper = libsecret
